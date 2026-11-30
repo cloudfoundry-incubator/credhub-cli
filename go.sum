@@ -4,8 +4,8 @@ github.com/bmatcuk/doublestar v1.3.4 h1:gPypJ5xD31uhX6Tf54sDPUOBXTqKH4c9aPY66CyQ
 github.com/bmatcuk/doublestar v1.3.4/go.mod h1:wiQtGV+rzVYxB7WIlirSN++5HPtPlXEo9MEoZQC/PmE=
 github.com/cloudfoundry/bosh-cli/v7 v7.11.3 h1:03qW99xJQx8A0WXOgevhl8+nB6LjNdjw+zGOZ7pfxqQ=
 github.com/cloudfoundry/bosh-cli/v7 v7.11.3/go.mod h1:gBxV4d5A22hKlI3rT6j0RQmkWkkgKRYwGb50P8fs4Vc=
-github.com/cloudfoundry/bosh-utils v0.0.677 h1:+Gj/n98YbnLc99pvg4RQOuKj4+U6aVuSjXrq8VxV0gA=
-github.com/cloudfoundry/bosh-utils v0.0.677/go.mod h1:AvodyCfcYNRxOtug77Hw4XbfI4GUCV6gfehG/5Xm6zg=
+github.com/cloudfoundry/bosh-utils v0.0.678 h1:coRD+X8kjbOLcH7EChx0qbXvDopIdcrxcwuZrtOWObE=
+github.com/cloudfoundry/bosh-utils v0.0.678/go.mod h1:AvodyCfcYNRxOtug77Hw4XbfI4GUCV6gfehG/5Xm6zg=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 h1:oy59UYcspoP44ggE8DM3kjxl1+sTFd802bbZlBBhBMk=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851/go.mod h1:72EEm1oq5oXqGfu9XGtaRPWEcAFYd/P10cMNln0QhA8=
 github.com/cloudfoundry/socks5-proxy v0.2.198 h1:7St43DWiRqm/St5EFpN/10oFrHqr4WsEjHyJPBaw1Y0=
